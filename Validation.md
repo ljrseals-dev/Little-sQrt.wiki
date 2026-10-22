@@ -1,37 +1,3 @@
-Below are two paste-ready wiki pages: an updated Home.md (adds a Validation entry to the TOC and a short status blurb) and a new Validation.md page.
-
----
-
-Home.md — updated
-
-Replace the existing ## 📚 Table of Contents block and add the validation blurb after the Features section.
-
-```markdown
-## 📚 Table of Contents
-
-1. [Overview](#-overview)
-2. [Features](#-features)
-3. [Installation](#-installation)
-4. [Usage Guide](#-usage-guide)
-5. [API Reference](#-api-reference)
-6. [Validation](#-validation)
-7. [Contributing](#-contributing)
-```
-
-And add this section immediately after ✨ Features:
-
-```markdown
-## ✅ Validation
-
-Little sQrt ships with a calibration suite that checks the meter against **independent references only** — closed-form BS.1770-4 formulas, the published 48 kHz filter coefficients, a separately written reference meter, and the EBU Tech 3342 percentile definition. No test uses the tool's own output as its baseline.
-
-**Current status: 15/15 calibration tests passing** on synthetic signals across 44.1/48/96/192 kHz, mono and multichannel, including a true-peak intersample test and an end-to-end file-processing test.
-
-This is **not** a broadcast conformance certification. Official BS.1770/EBU reference vectors have not yet been integrated, and the default 8× output pipeline is not covered end-to-end. See **[Validation](Validation)** for the full test matrix, the closed-form derivations, and the honest list of gaps.
-```
-
----
-
 Validation.md — new page
 
 ```markdown
