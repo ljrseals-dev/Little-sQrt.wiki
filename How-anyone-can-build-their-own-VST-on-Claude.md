@@ -1,4 +1,6 @@
-[Picture Unavailable]
+<p align="center">
+  <img src="https://github.com/ljrseals-dev/Little-sQrt/blob/main/images/littlesqrt-meter-banner.png" alt="Little-sQrt Banner" width="100%">
+</p>
 
 
 That picture is a layout mockup drawn from the plugin's layout file (littlesqrt.uidesc), with example readings filled in. It is not a screenshot. I haven't seen the real window on screen yet, so your DAW's version may look slightly different.
