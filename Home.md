@@ -34,7 +34,7 @@ Little sQrt ships with a calibration suite that checks the meter against **indep
 **Current status: 15/15 calibration tests passing** on synthetic signals across 44.1/48/96/192 kHz, mono and multichannel, including a true-peak intersample test and an end-to-end file-processing test.
 
 This is **not** a broadcast conformance certification. Official BS.1770/EBU reference vectors have not yet been integrated, and the default 8× output pipeline is not covered end-to-end. See **[Validation](Validation)** for the full test matrix, the closed-form derivations, and the honest list of gaps.
-```
+
 
 ---
 
