@@ -1,4 +1,6 @@
 [Picture Unavailable]
+
+
 That picture is a layout mockup drawn from the plugin's layout file (littlesqrt.uidesc), with example readings filled in. It is not a screenshot. I haven't seen the real window on screen yet, so your DAW's version may look slightly different.
 
 How anyone can build their own VST on Claude
