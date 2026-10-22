@@ -22,6 +22,23 @@ Little-sQrt provides robust loudness processing, multi-channel support, and fore
  * **Numba Acceleration:** Optional JIT high-performance execution, with seamless auto-fallback to NumPy/SciPy if unavailable.
  * **Batch Processing:** Multi-process batch execution featuring per-task error isolation.
  * **Deterministic JSON Reports:** Forensic-grade reporting cleanly separating measurement (input properties), render (gain & limiting actions), and verification (final file actual properties).
+
+Below are two paste-ready wiki pages: an updated Home.md (adds a Validation entry to the TOC and a short status blurb) and a new Validation.md page.
+
+---
+
+```markdown
+## ✅ Validation
+
+Little sQrt ships with a calibration suite that checks the meter against **independent references only** — closed-form BS.1770-4 formulas, the published 48 kHz filter coefficients, a separately written reference meter, and the EBU Tech 3342 percentile definition. No test uses the tool's own output as its baseline.
+
+**Current status: 15/15 calibration tests passing** on synthetic signals across 44.1/48/96/192 kHz, mono and multichannel, including a true-peak intersample test and an end-to-end file-processing test.
+
+This is **not** a broadcast conformance certification. Official BS.1770/EBU reference vectors have not yet been integrated, and the default 8× output pipeline is not covered end-to-end. See **[Validation](Validation)** for the full test matrix, the closed-form derivations, and the honest list of gaps.
+```
+
+---
+
 ## 📦 Installation
 Clone the repository and install the required dependencies:
 ```bash
