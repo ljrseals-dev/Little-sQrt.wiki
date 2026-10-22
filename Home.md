@@ -27,7 +27,6 @@ Below are two paste-ready wiki pages: an updated Home.md (adds a Validation entr
 
 ---
 
-```markdown
 ## ✅ Validation
 
 Little sQrt ships with a calibration suite that checks the meter against **independent references only** — closed-form BS.1770-4 formulas, the published 48 kHz filter coefficients, a separately written reference meter, and the EBU Tech 3342 percentile definition. No test uses the tool's own output as its baseline.
